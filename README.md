@@ -1,7 +1,8 @@
 # Otto Dance
 
 <p align="center">
-  <img src="assets/otto.png" alt="Робот Отто" width="282">
+  <img src="assets/otto-dance.gif" alt="Отто танцует" width="300"><br>
+  <a href="assets/otto.png">Статичный рисунок Отто</a>
 </p>
 
 <p align="center">
